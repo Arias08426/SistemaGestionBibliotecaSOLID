@@ -1,5 +1,9 @@
 COMO EJECUTAR EL CODIGO, CON EL SIGUIENTE COMANDO:
+
 python -m main
+
+
+
 
 LOGS DE LA TERMINAL
 <img width="579" height="788" alt="image" src="https://github.com/user-attachments/assets/037d6dc9-21e7-49ca-945e-1a57ff0f4978" />
